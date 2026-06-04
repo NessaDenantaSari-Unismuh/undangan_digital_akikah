@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tasyakuran Aqiqah | Calysha Nur Azzahra Selayar</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css">
+    <style>
+        /* Memastikan konten utama tersembunyi di awal agar fungsi Buka Undangan berjalan lancar */
+        #main-content {
+            display: none;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- ========================================================
+         SEKSI COVER / WELCOME SCREEN
+    ========================================================= -->
+    <section class="cover" id="cover">
+        <div class="cover-content">
+            <p class="small-title">TASYAKURAN AQIQAH</p>
+            <h1 class="baby-name">Calysha Nur Azzahra Selayar</h1>
+            
+            <div class="hero-image">
+                <img src="assets/kaca.png" alt="Calysha Nur Azzahra Selayar">
+            </div>
+
+            <div class="guest-box">
+                <span class="dear-text">Dear:</span>
+                <h3 id="guest-name">Nama Tamu</h3>
+                <span class="at-place">di Tempat</span>
+            </div>
+
+            <button id="openBtn">
+                <i class="fa-solid fa-envelope"></i>
+                Buka Undangan
+            </button>
+        </div>
+    </section>
+
+    <!-- ========================================================
+         KONTEN UTAMA UNDANGAN
+    ========================================================= -->
+    <main id="main-content">
+
+<!-- SLIDE 2: SEKSI HERO / PEMBUKA -->
+        <section class="hero" id="slide-undangan">
+            <div class="video-container">
+                <video autoplay loop muted playsinline class="video-bg" id="openingVideo">
+                    <source src="assets/vd2.mp4" type="video/mp4">
+                    Browser Anda tidak mendukung video HTML5.
+                </video>
+                <div class="video-overlay"></div>
+            </div>
+            
+            <!-- Perhatikan pergantian class 'animate-pembuka' dan 'delay-x' di bawah ini -->
+            <div class="container hero-content">
+                <span class="arabic-small animate-pembuka delay-1">بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ</span>
+                <h2 class="salam-text animate-pembuka delay-2">ASSALAMU'ALAIKUM WARAHMATULLAAHI WABARAKAATUH</h2>
+                <p class="kami-text animate-pembuka delay-3">kami</p>
+                <h3 class="ortu-name animate-pembuka delay-4">SULAIMAN SELAYAR & WITRIA MALRA SARI</h3>
+                <p class="teks-undangan animate-pembuka delay-5">
+                    Dengan memohon rahmat dan ridha Allah SWT, kami bermaksud menyelenggarakan acara Tasyakuran Aqiqah putri kami. Dengan penuh hormat, kami mengundang Bapak/Ibu/Saudara/i untuk berkenan hadir serta memberikan doa terbaik bagi buah hati kami. Merupakan suatu kehormatan dan kebahagiaan bagi keluarga kami apabila Bapak/Ibu/Saudara/i dapat meluangkan waktu untuk hadir dalam acara tersebut.
+                </p>
+                <h1 class="baby-main-title animate-pembuka delay-6">CALYSHA NUR AZZAHRA SELAYAR</h1>
+            </div>
+        </section>
+
+        <!-- SLIDE 3: SEKSI SAVE THE DATE & COUNTDOWN -->
+        <section class="save-date">
+            <div class="container save-date-inner-card" data-aos="fade-up">
+                <h2 data-aos="fade-down" data-aos-delay="100">Save The Date</h2>
+                
+                <!-- Countdown Timer Bergerak Membesar -->
+                <div class="countdown" data-aos="zoom-in" data-aos-delay="300">
+                    <div class="box">
+                        <span id="days">00</span>
+                        <small>Hari</small>
+                    </div>
+                    <div class="box">
+                        <span id="hours">00</span>
+                        <small>Jam</small>
+                    </div>
+                    <div class="box">
+                        <span id="minutes">00</span>
+                        <small>Menit</small>
+                    </div>
+                    <div class="box">
+                        <span id="seconds">00</span>
+                        <small>Detik</small>
+                    </div>
+                </div>
+
+                <!-- Detail Acara Berefek Gerak Memutar (Flip) Elegan -->
+                <div class="event-card" data-aos="flip-up" data-aos-delay="500">
+                    <div class="item">
+                        <i class="far fa-calendar-alt"></i>
+                        <h4>Tanggal</h4>
+                        <p>06 Juni 2026</p>
+                    </div>
+                    <div class="item">
+                        <i class="far fa-clock"></i>
+                        <h4>Waktu</h4>
+                        <p>09.30 WIB - Selesai</p>
+                    </div>
+                    <div class="item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <h4>Tempat</h4>
+                        <p>Gedung Manggala Wanabakti</p>
+                    </div>
+                </div>
+
+                <!-- Google Calendar Button -->
+                <div class="calendar-btn-wrapper" data-aos="fade-up" data-aos-delay="600">
+                    <a href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Tasyakuran+Aqiqah+Calysha+Nur+Azzahra+Selayar&dates=20260606T023000Z/20260606T070000Z&details=Mengharap+kehadiran+Bapak/Ibu/Saudara/i+dalam+acara+Tasyakuran+Aqiqah+putri+kami+Calysha+Nur+Azzahra+Selayar.&location=Gedung+Manggala+Wanabakti,+Jakarta+Pusat&sf=true&output=xml" target="_blank" class="calendar-btn">
+                        <i class="far fa-calendar-plus"></i> Ingatkan Saya
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- SLIDE 4: SEKSI GALERI FOTO -->
+        <section class="gallery">
+            <div class="gallery-decor decoration-1"></div>
+            <div class="gallery-decor decoration-2"></div>
+
+            <div class="container" data-aos="fade-up">
+                <h2 data-aos="fade-down" data-aos-delay="100">Our Little Sunshine</h2>
+                <p class="gallery-intro" data-aos="fade-up" data-aos-delay="200">Momen-momen berharga pertumbuhan Calysha yang penuh kebahagiaan.</p>
+                
+                <!-- Foto-foto Polaroid Masuk Secara Bergantian Turun-Naik -->
+                <div class="gallery-grid">
+                    <div class="gallery-item item-main" data-aos="zoom-in" data-aos-delay="300">
+                        <div class="polaroid-frame">
+                            <img src="assets/bayi2.jpeg" alt="Calysha 1">
+                        </div>
+                    </div>
+                    <div class="gallery-item item-left" data-aos="fade-right" data-aos-delay="500">
+                        <div class="polaroid-frame">
+                            <img src="assets/bayi3.jpeg" alt="Calysha 2">
+                        </div>
+                    </div>
+                    <div class="gallery-item item-right" data-aos="fade-left" data-aos-delay="700">
+                        <div class="polaroid-frame">
+                            <img src="assets/bayi4.jpeg" alt="Calysha 3">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+<!-- SLIDE 5: SEKSI DOA WITH VIDEO BACKGROUND -->
+        <section class="prayer-section-new">
+            <div class="video-container">
+                <video autoplay loop muted playsinline class="video-bg">
+                    <source src="assets/vd2.mp4" type="video/mp4">
+                    Browser Anda tidak mendukung video HTML5.
+                </video>
+                <!-- KUNCI: Overlay digelapkan menjadi 65% agar video tidak terlalu mencolok -->
+                <div class="video-overlay" style="background: rgba(0, 0, 0, 0.65) !important;"></div>
+            </div>
+
+            <div class="container" data-aos="fade-up" style="position: relative; z-index: 3;">
+                <!-- Ditambahkan kartu pelindung teks agar tidak silau/terlalu transparan -->
+                <div class="prayer-card-luxe">
+                    <div class="prayer-direct-content">
+                        <i class="fas fa-heart" style="font-size: 1.2rem; color: #d4b26f; display: block; margin: 0 auto 15px auto; text-align: center;"></i>
+                        
+                        <!-- Ayat Al-Quran -->
+                        <div class="verse-container" data-aos="fade-up" data-aos-delay="200" style="text-align: center; margin-bottom: 20px;">
+                            <h2 class="arabic-prayer" style="font-size: 1.6rem !important; color: #e5cb99 !important; font-weight: 600; margin-bottom: 10px;">وَاجْعَلْنَا لِلْمُتَّقِينَ إِمَامًا</h2>
+                            <p class="verse-translation" style="font-size: 0.9rem !important; max-width: 500px; margin: 5px auto 0 auto; opacity: 0.9; color: #ffffff !important; line-height: 1.6;">
+                                "Dan jadikanlah kami imam bagi orang-orang yang bertakwa."
+                                <br><span class="verse-source" style="font-size: 0.8rem; color: #d4b26f !important; font-weight: 500;">(QS. Al-Furqan: 74)</span>
+                            </p>
+                        </div>
+
+                        <!-- Garis Pembatas internal -->
+                        <div style="height: 1px; background: linear-gradient(to right, transparent, rgba(212, 178, 111, 0.5), transparent); margin: 20px auto; width: 50%;"></div>
+
+                        <!-- Doa Inti -->
+                        <div class="prayer-text-content" data-aos="fade-up" data-aos-delay="400" style="text-align: center; max-width: 500px; margin: 0 auto 20px auto; line-height: 1.6;">
+                            <p style="margin-bottom: 8px; font-size: 0.93rem; color: #ffffff !important;">Ya Allah, jadikanlah putri kami anak yang saleha, sehat, cerdas, serta pembawa keberkahan bagi keluarga.</p>
+                            <p style="font-style: italic; font-weight: 400; font-size: 0.9rem; color: #d4b26f !important;">Aamiin Ya Rabbal 'Alamin.</p>
+                        </div>
+                        
+                        <h3 data-aos="fade-up" data-aos-delay="500" style="text-align: center; font-family: 'Poppins', sans-serif; font-weight: 400; font-size: 0.95rem; color: #e5cb99 !important; letter-spacing: 1px; margin-top: 25px;">— Kel. Sulaiman Selayar —</h3>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- SEKSI LOKASI ACARA -->
+        <section class="location" data-aos="fade-up">
+            <div class="container">
+                <h2 style="text-align: center; margin-bottom: 20px; font-size: 1.5rem;">Lokasi Acara</h2>
+                <div class="map-box" data-aos="zoom-in" data-aos-delay="200">
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3966.4216853860046!2d106.8003117!3d-6.2080436!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e69f6a455a29799%3A0x67db23a54d6fa0a0!2sGedung%20Manggala%20Wanabakti!5e0!3m2!1sid!2sid!4v1717468000000!5m2!1sid!2sid" 
+                        loading="lazy" 
+                        referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+                <a href="https://maps.app.goo.gl/KE1f3vX7VoHbYDGB7" target="_blank" class="map-btn" data-aos="fade-up" data-aos-delay="300" style="font-size: 0.85rem; padding: 10px 20px;">
+                    <i class="fas fa-map-marker-alt"></i> Buka Google Maps
+                </a>
+            </div>
+        </section>
+
+        <!-- SEKSI UCAPAN / RSVP (LATAR BARU & INPUT MINIMALIS) -->
+        <section class="wishes" data-aos="fade-up">
+            <div class="container">
+                <h2 style="text-align: center; margin-bottom: 3px; font-size: 1.5rem;">Ucapan & Doa</h2>
+                <p class="wishes-subtitle" style="text-align: center; margin-bottom: 20px; font-size: 0.85rem;">Berikan ucapan harapan tulus Anda</p>
+                
+                <div class="rsvp-summary" data-aos="fade-up" data-aos-delay="200" style="margin-bottom: 20px;">
+                    <div class="rsvp-box hadir" style="padding: 8px 15px;">
+                        <span class="count-num" id="count-hadir" style="font-size: 1.1rem;">0</span>
+                        <span class="count-label" style="font-size: 0.75rem;"><i class="fas fa-check-circle"></i> Hadir</span>
+                    </div>
+                    <div class="rsvp-box tidak-hadir" style="padding: 8px 15px;">
+                        <span class="count-num" id="count-tidak-hadir" style="font-size: 1.1rem;">0</span>
+                        <span class="count-label" style="font-size: 0.75rem;"><i class="fas fa-times-circle"></i> Absen</span>
+                    </div>
+                </div>
+
+                <div class="form-wrapper-luxury" data-aos="fade-up" data-aos-delay="300" style="background: transparent; box-shadow: none; padding: 0; border: none;">
+                    <div class="comments-count" style="color: #d4b26f; margin-bottom: 12px; font-size: 0.85rem;"><i class="fas fa-comments"></i> <span id="total-comments">0</span> Ucapan</div>
+                    
+                    <form class="wish-form" id="rsvp-form">
+                        <div class="input-group" style="background: rgba(255, 255, 255, 0.07); border: 1px solid rgba(212, 178, 111, 0.2); padding: 8px 12px;">
+                            <i class="fas fa-user input-icon" style="color: #d4b26f; font-size: 0.85rem;"></i>
+                            <input type="text" id="input-nama" placeholder="Nama Lengkap" required style="color: #fff; font-size: 0.85rem;">
+                        </div>
+                        
+                        <div class="input-group" style="background: rgba(255, 255, 255, 0.07); border: 1px solid rgba(212, 178, 111, 0.2); padding: 8px 12px;">
+                            <i class="fas fa-comment-dots input-icon-textarea" style="color: #d4b26f; font-size: 0.85rem;"></i>
+                            <textarea id="input-ucapan" placeholder="Tulis doa Anda..." required style="color: #fff; font-size: 0.85rem; height: 70px;"></textarea>
+                        </div>
+                        
+                        <div class="input-group" style="background: rgba(255, 255, 255, 0.07); border: 1px solid rgba(212, 178, 111, 0.2); padding: 8px 12px;">
+                            <i class="fas fa-envelope-open-text input-icon" style="color: #d4b26f; font-size: 0.85rem;"></i>
+                            <select id="input-kehadiran" required style="color: #d4b26f; background: transparent; font-size: 0.85rem; cursor: pointer;">
+                                <option value="" disabled selected hidden>Konfirmasi Kehadiran</option>
+                                <option value="Hadir" style="color: #000; background: #fff;">SAYA AKAN HADIR</option>
+                                <option value="Tidak Hadir" style="color: #000; background: #fff;">BERHALANGAN HADIR</option>
+                            </select>
+                        </div>
+                        
+                        <button type="submit" class="submit-btn-luxury" style="padding: 10px 20px; font-size: 0.85rem;">
+                            <span>Kirim</span> <i class="fas fa-paper-plane" style="font-size: 0.75rem;"></i>
+                        </button>
+                    </form>
+                </div>
+
+                <div id="wishes-container" class="wishes-display-list" data-aos="fade-up" data-aos-delay="400" style="margin-top: 20px;">
+                    <!-- Data Komentar -->
+                </div>
+            </div>
+        </section>
+
+        
+        <!-- SEKSI TERIMA KASIH (FOOTER) MINIMALIS -->
+<footer class="custom-footer-clean">
+    <div class="container text-center">
+        <!-- Ucapan Terima Kasih Singkat -->
+        <h2 class="footer-thanks-title">Terima Kasih</h2>
+        <p class="footer-salam-text">Wassalamu'alaikum Warahmatullahi Wabarakatuh</p>
+        
+</footer>
+
+    </main>
+
+    <!-- ========================================================
+         AUDIO & TOMBOL MUSIK MELAYANG
+    ========================================================= -->
+    <audio id="music" loop preload="auto">
+        <source src="assets/Baraka_Allahu_Lakuma.mp3" type="audio/mpeg">
+    </audio>
+
+    <button id="musicBtn" style="position: fixed; bottom: 20px; right: 20px; width: 50px; height: 50px; background: rgba(255,255,255,0.95); border: 1px solid rgba(165,127,67,0.3); border-radius: 50%; z-index: 9999; display: none; align-items: center; justify-content: center; cursor: pointer; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
+        <i id="musicIcon" class="fas fa-compact-disc fa-spin" style="font-size: 22px; color: #a57f43;"></i>
+    </button>
+
+    <div class="ambient-particles"></div>
+
+    <!-- Panggil Library Eksternal -->
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+    <script src="script.js"></script>
+
+</body>
+</html>
